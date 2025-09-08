@@ -10,8 +10,9 @@
 - Sales by Outlet Size  
 - Sales by Outlet Type  
 - Sales by Outlet Location  
-- Sales by Establishment Year  
-
+- Sales by Establishment Year
+## Dataset used
+- <a href = "https://github.com/Jonesgeneva/Blinkit-Data-Analysis/blob/main/Blinkit-Grocery-Data.xlsx"> Blinkit Dataset</a>
 ## Project Objective
 To analyze Blinkit’s sales data, identify **top and low performing products/outlets**, and provide **data-driven insights** for better decision-making.
 
