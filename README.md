@@ -20,7 +20,7 @@ To analyze Blinkit’s sales data, identify **top and low performing products/ou
 This project explores Blinkit’s dataset to evaluate **sales trends, customer preferences, and outlet performance** using defined KPIs.  
 The focus is on **understanding product demand, outlet contribution, and customer satisfaction**.
 ## Dashboard link
-
+- <a href = "https://github.com/Jonesgeneva/Blinkit-Data-Analysis/blob/main/Screenshot%202025-09-08%20205929.png"> view dashboard </a>
 ## Process
 1. Data Understanding  
 2. KPI Definition  
